@@ -36,6 +36,23 @@ Check out the `test_scripts/` folder for example programs and test cases! These 
 
 The test scripts are great for learning Javon syntax and seeing the language in action.
 
+DISCLAIMER.:
+So far, What Javon does NOT support (based on the transpiler):
+
+Classes and inheritance
+Explicit type declarations like List<String>
+Dictionary/Map literals with {}
+Method definitions with return types
+Exception handling (try/except)
+
+These will be added in the near future. for now just read the test_scripts folder.
+1-5 Beginner Scripts
+6-10 Intermediate
+11-15 Advanced
+im_test Using import statements.
+
+Feel free to ignore everything else in the README.
+
 ## Language Features
 
 ### Classes and Objects

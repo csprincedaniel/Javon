@@ -1,0 +1,49 @@
+#EXPLICIT TYPES HAVE NOT BEEN ADDED YET!
+
+# Simple Javon program with explicit types
+import java.util.ArrayList
+import java.util.HashMap
+
+# Test explicit type declarations
+int age = 25
+double price = 19.99
+boolean isActive = True
+String name = "Alice"
+
+print("Age:", age)
+print("Price:", price)
+print("Active:", isActive)
+print("Name:", name)
+
+# Test simple class
+class Person:
+    private String name
+    private int age
+    
+    def __init__(self, String name, int age):
+        this.name = name
+        this.age = age
+    
+    def getName(self) -> String:
+        return this.name
+    
+    def greet(self):
+        print("Hello, I am", this.name)
+
+# Test simple function
+def addNumbers(int a, int b) -> int:
+    int result = a + b
+    return result
+
+# Test main code
+Person person = Person("Bob", 30)
+person.greet()
+
+int sum = addNumbers(5, 10)
+print("Sum:", sum)
+
+# Test for loop
+for int i in range(3):
+    print("Number:", i)
+
+print("Program completed!")
