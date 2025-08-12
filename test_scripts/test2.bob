@@ -1,0 +1,12 @@
+# If-else and loops
+x = 10
+if x > 5:
+    print("x is big")
+else:
+    print("x is small")
+
+for i in range(0, 5):
+    if i % 2 == 0:
+        print("Even:", i)
+    else:
+        print("Odd:", i)

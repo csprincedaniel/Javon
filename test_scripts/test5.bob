@@ -1,0 +1,23 @@
+# List operations
+numbers = [1, 2, 3, 4, 5]
+names = ["Alice", "Bob", "Charlie"]
+
+print("Numbers:", numbers)
+print("Names:", names)
+
+def sum_list(lst):
+    total = 0
+    for item in lst:
+        total = total + item
+    return total
+
+print("Sum:", sum_list(numbers))
+
+def find_max(lst):
+    max_val = lst[0]
+    for item in lst:
+        if item > max_val:
+            max_val = item
+    return max_val
+
+print("Max:", find_max(numbers))

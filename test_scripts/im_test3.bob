@@ -1,0 +1,87 @@
+import java.lang.StringBuilder
+import java.util.StringTokenizer
+import java.lang.String
+
+# Advanced string operations using Java string libraries
+def string_builder_operations():
+    sb = StringBuilder()
+    sb.append("Hello")
+    sb.append(" ")
+    sb.append("World")
+    sb.append("!")
+    
+    result = sb.toString()
+    print("StringBuilder result:", result)
+    print("Length:", sb.length())
+    
+    # Building a larger string efficiently
+    large_string = StringBuilder()
+    for i in range(0, 10):
+        large_string.append("Line ")
+        large_string.append(i)
+        large_string.append("\n")
+    
+    print("Large string length:", large_string.length())
+
+def string_tokenizer_demo():
+    text = "apple,banana,cherry,date,elderberry"
+    tokenizer = StringTokenizer(text, ",")
+    
+    count = 0
+    print("Parsing fruits:")
+    while tokenizer.hasMoreTokens():
+        token = tokenizer.nextToken()
+        count = count + 1
+        print("Fruit", count, ":", token)
+    
+    # Process different delimiters
+    sentence = "The quick brown fox jumps"
+    word_tokenizer = StringTokenizer(sentence, " ")
+    word_count = 0
+    
+    while word_tokenizer.hasMoreTokens():
+        word = word_tokenizer.nextToken()
+        word_count = word_count + 1
+        print("Word", word_count, ":", word)
+
+def string_analysis():
+    text = "The Quick Brown Fox Jumps Over The Lazy Dog"
+    
+    print("Original text:", text)
+    print("Length:", text.length())
+    print("Uppercase:", text.toUpperCase())
+    print("Lowercase:", text.toLowerCase())
+    
+    # Character analysis
+    vowel_count = 0
+    consonant_count = 0
+    space_count = 0
+    
+    for i in range(0, text.length()):
+        char = text.charAt(i)
+        if char == ' ':
+            space_count = space_count + 1
+        elif char == 'a' or char == 'e' or char == 'i' or char == 'o' or char == 'u' or 
+             char == 'A' or char == 'E' or char == 'I' or char == 'O' or char == 'U':
+            vowel_count = vowel_count + 1
+        else:
+            consonant_count = consonant_count + 1
+    
+    print("Vowels:", vowel_count)
+    print("Consonants:", consonant_count)
+    print("Spaces:", space_count)
+    
+    # String searching
+    if text.contains("Fox"):
+        print("Contains 'Fox': true")
+        print("Index of 'Fox':", text.indexOf("Fox"))
+    
+    if text.startsWith("The"):
+        print("Starts with 'The': true")
+    
+    if text.endsWith("Dog"):
+        print("Ends with 'Dog': true")
+
+string_builder_operations()
+string_tokenizer_demo()
+string_analysis()

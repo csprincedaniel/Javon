@@ -1,0 +1,94 @@
+import java.io.FileWriter
+import java.io.BufferedWriter
+import java.io.FileReader
+import java.io.BufferedReader
+import java.io.File
+
+# File operations using Java I/O
+def write_file_operations():
+    filename = "test_output.txt"
+    
+    try:
+        writer = FileWriter(filename)
+        writer.write("Hello, Bob Language!\n")
+        writer.write("This is a test file.\n")
+        writer.write("Line number 3\n")
+        writer.close()
+        print("File written successfully:", filename)
+    except:
+        print("Error writing file")
+
+def buffered_write_demo():
+    filename = "large_output.txt"
+    
+    try:
+        file_writer = FileWriter(filename)
+        buffered_writer = BufferedWriter(file_writer)
+        
+        for i in range(0, 100):
+            buffered_writer.write("Line number: ")
+            buffered_writer.write(str(i))
+            buffered_writer.write("\n")
+        
+        buffered_writer.close()
+        file_writer.close()
+        print("Buffered file written:", filename)
+    except:
+        print("Error with buffered writing")
+
+def file_info_operations():
+    filename = "test_output.txt"
+    file = File(filename)
+    
+    if file.exists():
+        print("File exists:", filename)
+        print("File size:", file.length(), "bytes")
+        print("Can read:", file.canRead())
+        print("Can write:", file.canWrite())
+        print("Is directory:", file.isDirectory())
+        print("Is file:", file.isFile())
+    else:
+        print("File does not exist:", filename)
+
+def create_csv_file():
+    filename = "data.csv"
+    
+    try:
+        writer = FileWriter(filename)
+        
+        # Write CSV header
+        writer.write("Name,Age,Score\n")
+        
+        # Write data rows
+        writer.write("Alice,25,95\n")
+        writer.write("Bob,30,87\n")
+        writer.write("Charlie,22,92\n")
+        writer.write("Diana,28,89\n")
+        
+        writer.close()
+        print("CSV file created:", filename)
+    except:
+        print("Error creating CSV file")
+
+def log_file_operations():
+    log_filename = "application.log"
+    
+    try:
+        log_writer = FileWriter(log_filename, true)  # Append mode
+        
+        log_writer.write("INFO: Application started\n")
+        log_writer.write("DEBUG: Processing user data\n")
+        log_writer.write("WARN: Low memory warning\n")
+        log_writer.write("ERROR: Database connection failed\n")
+        log_writer.write("INFO: Application terminated\n")
+        
+        log_writer.close()
+        print("Log file updated:", log_filename)
+    except:
+        print("Error writing to log file")
+
+write_file_operations()
+buffered_write_demo()
+file_info_operations()
+create_csv_file()
+log_file_operations()

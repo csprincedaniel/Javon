@@ -1,0 +1,22 @@
+# Variable assignment
+x = 10
+y = 20
+
+# Math and printing
+print("Sum is", x + y)
+
+# Loop
+for i in range(0, 5):
+    print("i =", i)
+
+# Conditional
+if x > y:
+    print("x is greater")
+else:
+    print("y is greater")
+
+# Function
+def greet(name):
+    print("Hello", name)
+
+greet("Bob")

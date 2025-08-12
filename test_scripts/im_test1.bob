@@ -1,0 +1,90 @@
+import java.util.ArrayList
+import java.util.HashMap
+import java.util.HashSet
+import java.util.Stack
+import java.util.Queue
+
+# Working with Java Collections in Bob
+def test_collections():
+    # ArrayList operations
+    numbers = ArrayList()
+    numbers.add(10)
+    numbers.add(20)
+    numbers.add(30)
+    print("ArrayList size:", numbers.size())
+    print("First element:", numbers.get(0))
+    
+    # HashMap operations  
+    scores = HashMap()
+    scores.put("Alice", 95)
+    scores.put("Bob", 87)
+    scores.put("Charlie", 92)
+    print("Alice's score:", scores.get("Alice"))
+    print("Map size:", scores.size())
+    
+    # HashSet for unique values
+    unique_numbers = HashSet()
+    unique_numbers.add(1)
+    unique_numbers.add(2)
+    unique_numbers.add(1)  # Duplicate
+    print("Unique count:", unique_numbers.size())
+    
+    # Stack operations
+    stack = Stack()
+    stack.push("first")
+    stack.push("second")
+    stack.push("third")
+    print("Stack top:", stack.peek())
+    print("Popped:", stack.pop())
+    print("Stack size:", stack.size())
+
+test_collections()
+
+# Advanced collection operations
+def process_student_data():
+    students = HashMap()
+    students.put("John", 85)
+    students.put("Mary", 92)
+    students.put("David", 78)
+    students.put("Sarah", 96)
+    
+    total_score = 0
+    count = 0
+    
+    # Calculate average (simulated iteration)
+    if students.containsKey("John"):
+        total_score = total_score + students.get("John")
+        count = count + 1
+    if students.containsKey("Mary"):
+        total_score = total_score + students.get("Mary")
+        count = count + 1
+    if students.containsKey("David"):
+        total_score = total_score + students.get("David")
+        count = count + 1
+    if students.containsKey("Sarah"):
+        total_score = total_score + students.get("Sarah")
+        count = count + 1
+    
+    average = total_score / count
+    print("Class average:", average)
+    
+    # Find top performer
+    top_score = 0
+    top_student = ""
+    
+    if students.get("John") > top_score:
+        top_score = students.get("John")
+        top_student = "John"
+    if students.get("Mary") > top_score:
+        top_score = students.get("Mary")
+        top_student = "Mary"
+    if students.get("David") > top_score:
+        top_score = students.get("David")
+        top_student = "David"
+    if students.get("Sarah") > top_score:
+        top_score = students.get("Sarah")
+        top_student = "Sarah"
+    
+    print("Top student:", top_student, "with score:", top_score)
+
+process_student_data()

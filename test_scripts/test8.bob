@@ -1,0 +1,20 @@
+# Simple game logic
+def guess_game():
+    secret = 42
+    max_tries = 5
+    
+    for attempt in range(1, max_tries + 1):
+        print("Attempt", attempt)
+        guess = 30 + attempt * 3  # Simulated guesses
+        
+        if guess == secret:
+            print("Congratulations! You won!")
+            return
+        elif guess < secret:
+            print("Too low!")
+        else:
+            print("Too high!")
+    
+    print("Game over! The number was", secret)
+
+guess_game()
